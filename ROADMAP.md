@@ -3,7 +3,7 @@
 | Milestone | Scope | Status |
 |---|---|---|
 | M01 | Local CLI, embeddings, retrieval, generation and verification | Completed (local) |
-| M02 | GitHub publication and verified documentation | In progress |
+| M02 | GitHub publication and verified documentation | Completed |
 | M03 | Chunking, persistent vector index and ingestion | Planned |
 | M04 | Retrieval and answer evaluation | Planned |
 | M05 | Python HTTP API and containerization | Planned |
