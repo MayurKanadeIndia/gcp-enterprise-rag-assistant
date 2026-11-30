@@ -1,0 +1,1 @@
+Fictional lab access policy. Production access is granted through role-based access control and least privilege. Privileged access is reviewed every 90 days. Service account credentials must not be committed to source control.

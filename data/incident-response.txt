@@ -1,0 +1,1 @@
+Fictional lab incident response policy. A critical production incident must be acknowledged within 15 minutes. The on-call engineer opens an incident ticket, informs the incident commander and records the timeline. Recovery must be verified before closure.

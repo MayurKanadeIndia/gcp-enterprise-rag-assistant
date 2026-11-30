@@ -1,0 +1,1 @@
+Fictional lab deployment policy. Production deployments require two approvals: one from the application owner and one from the platform security team. A change ticket must be recorded before deployment. If a required approval is missing, the deployment must be blocked.
